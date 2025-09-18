@@ -1,7 +1,3 @@
-Конечно! Вот полный перевод документации на английский язык с добавленным разделом **Tips for Improving Generation**:
-
----
-
 # MetaDescriptionGenerator
 
 A class and utility for generating **meta descriptions** considering site language and keywords, using OpenAI/HuggingFace models.
