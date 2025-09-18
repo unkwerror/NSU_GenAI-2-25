@@ -7,6 +7,7 @@ A class and utility for generating **meta descriptions** considering site langua
 ## Contents
 
 * [Installation](#installation)
+* [Supported Models](#supported-models)
 * [Class Initialization](#class-initialization)
 * [Class Methods](#class-methods)
 
@@ -38,6 +39,23 @@ pip install -r requirements.txt
 HF_TOKEN=<your HuggingFace token>
 # or
 OPENAI_API_KEY=<your OpenAI token>
+```
+
+---
+
+## Supported Models
+
+The following models are supported for meta description generation:
+
+* `meta-llama/Llama-3.2-3B-Instruct:novita`
+* `moonshotai/Kimi-K2-Instruct-0905:novita`
+* `Qwen/Qwen3-Next-80B-A3B-Instruct:novita`
+* `openai/gpt-oss-20b:nebius`
+
+You can specify any of these models when initializing the class:
+
+```python
+generator = MetaDescriptionGenerator(model="Qwen/Qwen3-Next-80B-A3B-Instruct:novita")
 ```
 
 ---
